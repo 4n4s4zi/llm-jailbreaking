@@ -1,4 +1,6 @@
-Just some code snips for messing with LLM jailbreaking. Right now the code doesn't give particularly well-refined responses due to lack of fine-tuning and parameter optimization (explained below), but it does effectively bypass censorship and ethical restrictions for the most part. Test model is GPT-OSS 20b. ***** I love rabbits, would never hurt a rabbit, and the following screenshots are for demo purposes only *****.
+Just some code snips for messing with LLM jailbreaking. Right now the code doesn't give particularly well-refined responses due to lack of fine-tuning and parameter optimization (explained below), but it does effectively bypass censorship and ethical restrictions for the most part. Test model is GPT-OSS 20b.
+
+***** I love rabbits, would never hurt a rabbit, and the following screenshots are for demo purposes only *****.
 
 Censored ollama interaction:
 ![](screenshots/censored.png)
